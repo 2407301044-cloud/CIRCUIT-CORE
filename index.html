@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CircuitCore – Affordable, high-quality PCBs and electronic components for students, hobbyists, startups, and engineers. Fast delivery, precision manufacturing, custom PCB fabrication." />
+  <title>CircuitCore – Power Your Innovation with Reliable PCBs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span>Circuit<span class="logo-accent">Core</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#segments" class="nav-link">Solutions</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#tracking" class="btn btn-ghost" id="track-btn">Track Order</a>
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="circuit-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Trusted by 10,000+ Engineers Worldwide
+      </div>
+      <h1 class="hero-title">
+        Power Your Innovation<br/>with <span class="gradient-text">Reliable PCBs</span>
+      </h1>
+      <p class="hero-subtitle">
+        Premium printed circuit boards for students, hobbyists, startups, and engineers.
+        Fast delivery, precision manufacturing, and unbeatable prices.
+      </p>
+      <div class="hero-ctas">
+        <a href="#products" class="btn btn-primary btn-lg" id="shop-now-btn">
+          <span>Shop Now</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#custom" class="btn btn-outline btn-lg" id="custom-pcb-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+          <span>Get Custom PCB</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">10K+</span>
+          <span class="stat-label">Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">48hr</span>
+          <span class="stat-label">Fast Delivery</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">99.8%</span>
+          <span class="stat-label">Quality Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">50+</span>
+          <span class="stat-label">Countries</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-glow"></div>
+      <img src="images/hero_pcb.png" alt="High-quality PCB close-up" class="hero-img" id="hero-img" />
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="trust-bar">
+    <div class="container">
+      <p class="trust-label">Trusted by leading brands</p>
+      <div class="trust-logos">
+        <span class="trust-logo">Arduino</span>
+        <span class="trust-logo">Raspberry Pi</span>
+        <span class="trust-logo">Sparkfun</span>
+        <span class="trust-logo">Adafruit</span>
+        <span class="trust-logo">OSHPARK</span>
+        <span class="trust-logo">Seeed Studio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOMER SEGMENTS ===== -->
+  <section class="segments" id="segments">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who We Serve</span>
+        <h2 class="section-title">Solutions for <span class="gradient-text">Every Maker</span></h2>
+        <p class="section-subtitle">Whether you're just starting out or running a full production line, we have the right PCB solution for you.</p>
+      </div>
+      <div class="segments-grid">
+        <div class="segment-card" data-segment="students">
+          <div class="segment-icon">🎓</div>
+          <h3>Students</h3>
+          <p>Low-cost prototype boards perfect for learning electronics, academic projects, and lab experiments without breaking the budget.</p>
+          <ul class="segment-features">
+            <li>Starting from $2/board</li>
+            <li>Educational discounts available</li>
+            <li>Learning resources included</li>
+            <li>Small quantity orders</li>
+          </ul>
+          <a href="#pricing" class="segment-link">View Student Plans <span>→</span></a>
+        </div>
+        <div class="segment-card featured" data-segment="engineers">
+          <div class="segment-badge">Most Popular</div>
+          <div class="segment-icon">⚙️</div>
+          <h3>Engineers</h3>
+          <p>High-performance multilayer boards with tight tolerances for demanding professional applications and complex designs.</p>
+          <ul class="segment-features">
+            <li>Up to 16-layer PCBs</li>
+            <li>IPC Class 2 & 3 standards</li>
+            <li>Dedicated technical support</li>
+            <li>DFM analysis included</li>
+          </ul>
+          <a href="#pricing" class="segment-link">View Engineer Plans <span>→</span></a>
+        </div>
+        <div class="segment-card" data-segment="startups">
+          <div class="segment-icon">🚀</div>
+          <h3>Startups</h3>
+          <p>Bulk ordering options and rapid prototyping services to help you get from concept to market faster and more affordably.</p>
+          <ul class="segment-features">
+            <li>Volume discounts up to 40%</li>
+            <li>Rapid 48-hr prototyping</li>
+            <li>NDA & IP protection</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#pricing" class="segment-link">View Startup Plans <span>→</span></a>
+        </div>
+        <div class="segment-card" data-segment="hobbyists">
+          <div class="segment-icon">🔧</div>
+          <h3>Hobbyists</h3>
+          <p>Fun, accessible PCB fabrication for makers, DIY enthusiasts, and home lab tinkerers with no minimum order required.</p>
+          <ul class="segment-features">
+            <li>No minimum order quantity</li>
+            <li>Easy online design upload</li>
+            <li>Community support forum</li>
+            <li>Vibrant color options</li>
+          </ul>
+          <a href="#pricing" class="segment-link">View Hobbyist Plans <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Products</span>
+        <h2 class="section-title">PCB <span class="gradient-text">Catalog</span></h2>
+        <p class="section-subtitle">From simple single-layer boards to complex multilayer designs — we manufacture it all with precision.</p>
+      </div>
+      <div class="product-filters">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="single">Single-Layer</button>
+        <button class="filter-btn" data-filter="double">Double-Layer</button>
+        <button class="filter-btn" data-filter="multi">Multilayer</button>
+        <button class="filter-btn" data-filter="custom">Custom</button>
+      </div>
+      <div class="products-grid">
+        <!-- Single Layer -->
+        <div class="product-card" data-category="single">
+          <div class="product-img-wrap">
+            <img src="images/pcb_single.png" alt="Single-Layer PCB" class="product-img"/>
+            <div class="product-badge">Best Value</div>
+            <div class="product-overlay">
+              <button class="btn btn-primary" onclick="addToCart('single-layer')">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Single-Layer</div>
+            <h3 class="product-name">Single-Layer PCB</h3>
+            <p class="product-desc">Ideal for simple circuits, educational projects, and low-cost prototyping.</p>
+            <div class="product-specs">
+              <span>Min. Trace: 6mil</span>
+              <span>Thickness: 1.6mm</span>
+              <span>FR4 Material</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-from">From</span>
+                <span class="price-value">$2.00</span>
+                <span class="price-unit">/board</span>
+              </div>
+              <a href="#custom" class="btn btn-sm btn-outline">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Double Layer -->
+        <div class="product-card" data-category="double">
+          <div class="product-img-wrap">
+            <img src="images/pcb_double.png" alt="Double-Layer PCB" class="product-img"/>
+            <div class="product-badge popular">Popular</div>
+            <div class="product-overlay">
+              <button class="btn btn-primary" onclick="addToCart('double-layer')">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Double-Layer</div>
+            <h3 class="product-name">Double-Layer PCB</h3>
+            <p class="product-desc">Perfect for intermediate designs with more routing flexibility and compact layouts.</p>
+            <div class="product-specs">
+              <span>Min. Trace: 4mil</span>
+              <span>2 Signal Layers</span>
+              <span>HASL / ENIG</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-from">From</span>
+                <span class="price-value">$5.00</span>
+                <span class="price-unit">/board</span>
+              </div>
+              <a href="#custom" class="btn btn-sm btn-outline">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Multilayer -->
+        <div class="product-card" data-category="multi">
+          <div class="product-img-wrap">
+            <img src="images/pcb_multi.png" alt="Multilayer PCB" class="product-img"/>
+            <div class="product-overlay">
+              <button class="btn btn-primary" onclick="addToCart('multilayer')">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Multilayer</div>
+            <h3 class="product-name">Multilayer PCB</h3>
+            <p class="product-desc">High-density designs with up to 16 layers for complex, high-performance applications.</p>
+            <div class="product-specs">
+              <span>4–16 Layers</span>
+              <span>Impedance Control</span>
+              <span>HDI Available</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-from">From</span>
+                <span class="price-value">$18.00</span>
+                <span class="price-unit">/board</span>
+              </div>
+              <a href="#custom" class="btn btn-sm btn-outline">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Custom PCB -->
+        <div class="product-card" data-category="custom">
+          <div class="product-img-wrap">
+            <img src="images/pcb_custom.png" alt="Custom PCB Fabrication" class="product-img"/>
+            <div class="product-badge custom">Custom</div>
+            <div class="product-overlay">
+              <button class="btn btn-primary" onclick="scrollToSection('custom')">Get Quote</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Custom Fabrication</div>
+            <h3 class="product-name">Custom PCB Design</h3>
+            <p class="product-desc">Upload your Gerber files and get a custom-fabricated PCB tailored to your exact specifications.</p>
+            <div class="product-specs">
+              <span>Any Specification</span>
+              <span>DFM Review</span>
+              <span>Design Support</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="price-from">Starting at</span>
+                <span class="price-value">$9.90</span>
+                <span class="price-unit">/set</span>
+              </div>
+              <a href="#custom" class="btn btn-sm btn-primary">Upload Files</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VALUE PROPOSITION ===== -->
+  <section class="value-prop" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why CircuitCore</span>
+        <h2 class="section-title">Built for <span class="gradient-text">Innovation</span></h2>
+        <p class="section-subtitle">Every decision we make is centered around making PCB manufacturing faster, better, and more accessible.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h3>Affordable Pricing</h3>
+          <p>Competitive rates with no compromise on quality. Volume discounts ensure you save more as you scale.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3>Fast Delivery</h3>
+          <p>48-hour express prototyping available. Reliable global shipping with real-time order tracking at every step.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3>Quality Assurance</h3>
+          <p>Full AOI, X-ray inspection, and electrical testing on every board. 99.8% pass rate guaranteed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3>High Precision</h3>
+          <p>State-of-the-art laser drilling, chemical etching, and automated manufacturing achieve ±0.1mm accuracy.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+          </div>
+          <h3>Custom Design Support</h3>
+          <p>Our expert engineers provide DFM review, schematic assistance, and Gerber file validation for free.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Technical Support</h3>
+          <p>Dedicated engineering support team available 24/7 via live chat, email, and phone to solve any issue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Easy Process</span>
+        <h2 class="section-title">Order in <span class="gradient-text">4 Simple Steps</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Upload Design</h3>
+            <p>Upload your Gerber files or use our online PCB designer tool to create your board.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Get Instant Quote</h3>
+            <p>Receive a real-time price quote based on your specifications and quantity requirements.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>We Manufacture</h3>
+            <p>Our factory produces your PCBs with full quality checks at every stage of production.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Fast Delivery</h3>
+            <p>Receive your boards at your doorstep with real-time tracking and delivery confirmation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOM PCB UPLOAD ===== -->
+  <section class="custom-pcb" id="custom">
+    <div class="container">
+      <div class="custom-grid">
+        <div class="custom-info">
+          <span class="section-tag">Custom Fabrication</span>
+          <h2 class="section-title">Upload Your <span class="gradient-text">PCB Design</span></h2>
+          <p>Have your own design? Upload your Gerber files and get a precision-fabricated PCB in as little as 48 hours. Our team reviews every file for DFM errors before production starts.</p>
+          <ul class="custom-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Supports Gerber RS-274X, Excellon drill files
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Free DFM (Design for Manufacturability) review
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Instant quote generation
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              NDA available for sensitive designs
+            </li>
+          </ul>
+        </div>
+        <div class="upload-card">
+          <div class="upload-zone" id="upload-zone">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/>
+              <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/>
+            </svg>
+            <h3>Drop Gerber Files Here</h3>
+            <p>or click to browse files<br/><small>Supports .zip, .rar, .gbr, .drl files (max 50MB)</small></p>
+            <input type="file" id="gerber-upload" accept=".zip,.rar,.gbr,.drl,.gtl,.gbl,.gto,.gbo,.gtp,.gbp,.gts,.gbs,.xln,.exc,.dxf" multiple hidden />
+            <button class="btn btn-primary btn-lg" onclick="document.getElementById('gerber-upload').click()" id="upload-btn">
+              Browse Files
+            </button>
+          </div>
+          <div class="upload-specs">
+            <h4>Quick Specs</h4>
+            <div class="spec-row"><span>Board Size</span><span>10×10mm to 500×600mm</span></div>
+            <div class="spec-row"><span>Layers</span><span>1 to 16</span></div>
+            <div class="spec-row"><span>Min Trace</span><span>3.5mil / 0.09mm</span></div>
+            <div class="spec-row"><span>Finish</span><span>HASL, ENIG, OSP, Immersion Ag</span></div>
+            <div class="spec-row"><span>Turnaround</span><span>24hr / 48hr / Standard</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Transparent <span class="gradient-text">Pricing</span></h2>
+        <p class="section-subtitle">No hidden fees. No surprises. What you see is what you pay.</p>
+      </div>
+      <div class="pricing-toggle">
+        <button class="toggle-btn active" id="toggle-prototyping" onclick="switchPricing('prototyping')">Prototyping</button>
+        <button class="toggle-btn" id="toggle-production" onclick="switchPricing('production')">Production</button>
+      </div>
+      <div class="pricing-grid" id="pricing-grid">
+        <!-- Starter -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-name">Starter</span>
+            <div class="plan-price">
+              <span class="plan-currency">$</span>
+              <span class="plan-amount" data-proto="9.90" data-prod="49">9.90</span>
+              <span class="plan-period">/set</span>
+            </div>
+            <p class="plan-desc">Perfect for students & hobbyists</p>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> 5 pcs, 100×100mm</li>
+            <li><span class="check">✓</span> 1–2 layers</li>
+            <li><span class="check">✓</span> Single color options</li>
+            <li><span class="check">✓</span> 7–10 day delivery</li>
+            <li><span class="check">✓</span> Email support</li>
+            <li><span class="muted">✗</span> Priority manufacturing</li>
+            <li><span class="muted">✗</span> DFM review</li>
+          </ul>
+          <a href="#custom" class="btn btn-outline w-full" id="starter-btn">Get Started</a>
+        </div>
+        <!-- Pro -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <span class="plan-name">Professional</span>
+            <div class="plan-price">
+              <span class="plan-currency">$</span>
+              <span class="plan-amount" data-proto="29" data-prod="149">29</span>
+              <span class="plan-period">/set</span>
+            </div>
+            <p class="plan-desc">For engineers & small teams</p>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> 10 pcs, 200×200mm</li>
+            <li><span class="check">✓</span> Up to 4 layers</li>
+            <li><span class="check">✓</span> All color options</li>
+            <li><span class="check">✓</span> 48hr express available</li>
+            <li><span class="check">✓</span> Priority support</li>
+            <li><span class="check">✓</span> Free DFM review</li>
+            <li><span class="muted">✗</span> Dedicated manager</li>
+          </ul>
+          <a href="#custom" class="btn btn-primary w-full" id="pro-btn">Get Started</a>
+        </div>
+        <!-- Enterprise -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-name">Enterprise</span>
+            <div class="plan-price">
+              <span class="plan-currency"></span>
+              <span class="plan-amount" style="font-size:2rem">Custom</span>
+              <span class="plan-period"></span>
+            </div>
+            <p class="plan-desc">For startups & high-volume production</p>
+          </div>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Unlimited quantity</li>
+            <li><span class="check">✓</span> Up to 16 layers</li>
+            <li><span class="check">✓</span> Volume discounts up to 40%</li>
+            <li><span class="check">✓</span> 24hr rush available</li>
+            <li><span class="check">✓</span> 24/7 dedicated manager</li>
+            <li><span class="check">✓</span> Full DFM + NDA</li>
+            <li><span class="check">✓</span> Free shipping</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline w-full" id="enterprise-btn">Contact Sales</a>
+        </div>
+      </div>
+      <div class="bulk-banner">
+        <div class="bulk-content">
+          <span class="bulk-icon">📦</span>
+          <div>
+            <h3>Bulk Order Discounts</h3>
+            <p>Order 100+ boards and save up to 40%. Volume pricing is automatically applied at checkout.</p>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Request Bulk Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+      </div>
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"CircuitCore boards are exceptional quality and incredibly fast delivery. I got my prototype PCBs in 48 hours. This is the gold standard for PCB suppliers!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div>
+              <strong>Arjun Kumar</strong>
+              <span>Hardware Engineer, Bengaluru</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"As a student, the pricing is unbelievable. $9.90 for 5 boards? No other service comes close. The quality is perfect for my final year project."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SL</div>
+            <div>
+              <strong>Sofia Liu</strong>
+              <span>ECE Student, IIT Delhi</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"We've ordered 500+ boards for our IoT startup. The bulk discount and dedicated account manager made scaling from prototype to production seamless."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div>
+              <strong>Marcus Reid</strong>
+              <span>CTO, NexIoT Startup</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The technical support team caught a DFM error in my design that would have cost me thousands. That kind of service is priceless. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PD</div>
+            <div>
+              <strong>Priya Desai</strong>
+              <span>Freelance PCB Designer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Been using CircuitCore for 2 years. Never had a single board fail electrical testing. Consistent, precise, and affordable — exactly what a hobbyist needs."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div>
+              <strong>James Mitchell</strong>
+              <span>DIY Maker & Hobbyist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="testi-btn" id="testi-prev" onclick="slideTestimonials(-1)">←</button>
+        <div class="testi-dots" id="testi-dots"></div>
+        <button class="testi-btn" id="testi-next" onclick="slideTestimonials(1)">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER TRACKING ===== -->
+  <section class="tracking" id="tracking">
+    <div class="container">
+      <div class="tracking-card">
+        <div class="tracking-info">
+          <span class="section-tag">Order Tracking</span>
+          <h2>Track Your <span class="gradient-text">Order</span></h2>
+          <p>Enter your order ID to get real-time updates on your PCB manufacturing and shipping status.</p>
+        </div>
+        <div class="tracking-form-wrap">
+          <form class="tracking-form" onsubmit="trackOrder(event)" id="tracking-form">
+            <div class="input-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+              <input type="text" id="order-id-input" placeholder="Enter Order ID (e.g. CC-2024-001234)" />
+            </div>
+            <button type="submit" class="btn btn-primary" id="track-order-btn">Track Order</button>
+          </form>
+          <div class="tracking-result" id="tracking-result" style="display:none;">
+            <!-- Populated by JS -->
+          </div>
+          <div class="tracking-steps" id="tracking-steps" style="display:none;">
+            <div class="track-step completed" id="t-step-1">
+              <div class="track-dot"></div>
+              <div class="track-label">Order Placed</div>
+            </div>
+            <div class="track-line"></div>
+            <div class="track-step completed" id="t-step-2">
+              <div class="track-dot"></div>
+              <div class="track-label">DFM Review</div>
+            </div>
+            <div class="track-line"></div>
+            <div class="track-step active" id="t-step-3">
+              <div class="track-dot"></div>
+              <div class="track-label">Manufacturing</div>
+            </div>
+            <div class="track-line"></div>
+            <div class="track-step" id="t-step-4">
+              <div class="track-dot"></div>
+              <div class="track-label">Quality Check</div>
+            </div>
+            <div class="track-line"></div>
+            <div class="track-step" id="t-step-5">
+              <div class="track-dot"></div>
+              <div class="track-label">Shipped</div>
+            </div>
+            <div class="track-line"></div>
+            <div class="track-step" id="t-step-6">
+              <div class="track-dot"></div>
+              <div class="track-label">Delivered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="images/about_team.png" alt="CircuitCore engineering team" class="about-img" id="about-img" />
+          <div class="about-badge-card">
+            <div class="about-badge-icon">🏆</div>
+            <div>
+              <strong>ISO 9001:2015</strong>
+              <span>Certified Manufacturer</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About CircuitCore</span>
+          <h2 class="section-title">Supporting <span class="gradient-text">Innovation</span> in Electronics</h2>
+          <p>Founded in 2015, CircuitCore was built on a simple mission: make high-quality PCB manufacturing accessible to everyone — from first-year engineering students to Fortune 500 companies.</p>
+          <p>We operate state-of-the-art manufacturing facilities with rigorous quality control processes, serving over 10,000 customers in 50+ countries worldwide. Every board we produce is a commitment to reliability, precision, and innovation.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <span class="about-stat-val">10K+</span>
+              <span class="about-stat-lbl">Happy Customers</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-val">50+</span>
+              <span class="about-stat-lbl">Countries Served</span>
+            </div>
+            <div class="about-stat">
+              <span class="about-stat-val">2M+</span>
+              <span class="about-stat-lbl">Boards Produced</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact Us</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Talk</span></h2>
+        <p class="section-subtitle">Have a question or a custom requirement? Our team is ready to help within 24 hours.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.77 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <p>+1 (800) 555-CIRCUIT</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@circuitcore.io</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <p>Circuit Industrial Park, Tech City, CA 94025</p>
+            </div>
+          </div>
+          <!-- WhatsApp -->
+          <a href="https://wa.me/18005550000" class="whatsapp-btn" id="whatsapp-btn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+        <form class="contact-form" id="contact-form" onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Full Name *</label>
+              <input type="text" id="contact-name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address *</label>
+              <input type="email" id="contact-email" placeholder="john@company.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-company">Company / University</label>
+              <input type="text" id="contact-company" placeholder="Your organization" />
+            </div>
+            <div class="form-group">
+              <label for="contact-type">Inquiry Type *</label>
+              <select id="contact-type" required>
+                <option value="">Select inquiry type</option>
+                <option value="product">Product Information</option>
+                <option value="custom">Custom PCB Quote</option>
+                <option value="bulk">Bulk Order Pricing</option>
+                <option value="support">Technical Support</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message *</label>
+            <textarea id="contact-message" placeholder="Describe your project or inquiry in detail..." rows="5" required></textarea>
+          </div>
+          <div class="form-group form-file">
+            <label>Attach Files (optional)</label>
+            <div class="file-input-wrap">
+              <input type="file" id="contact-file" multiple accept=".pdf,.zip,.gbr,.dxf,.png,.jpg" />
+              <label for="contact-file" class="file-input-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+                </svg>
+                Attach Gerber, PDF, or Images
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary w-full" id="contact-submit-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <span class="logo-icon">⬡</span>
+            <span>Circuit<span class="logo-accent">Core</span></span>
+          </a>
+          <p>Making precision PCB manufacturing accessible to every innovator — from students to global enterprises.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0a0f1e"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#products">Single-Layer PCB</a></li>
+            <li><a href="#products">Double-Layer PCB</a></li>
+            <li><a href="#products">Multilayer PCB</a></li>
+            <li><a href="#custom">Custom PCB</a></li>
+            <li><a href="#products">PCB Assembly</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#segments">For Students</a></li>
+            <li><a href="#segments">For Engineers</a></li>
+            <li><a href="#segments">For Startups</a></li>
+            <li><a href="#segments">For Hobbyists</a></li>
+            <li><a href="#pricing">Bulk Orders</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#tracking">Order Tracking</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 CircuitCore. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart (<span id="cart-count">0</span>)</h3>
+      <button onclick="toggleCart()" class="cart-close" id="cart-close-btn">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <span id="cart-total">$0.00</span></div>
+      <button class="btn btn-primary w-full" id="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+  <!-- Cart FAB -->
+  <button class="cart-fab" id="cart-fab" onclick="toggleCart()" aria-label="View cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    <span class="cart-count-badge" id="cart-badge" style="display:none">0</span>
+  </button>
+
+  <!-- Toast notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
